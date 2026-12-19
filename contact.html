@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Genuine Hands Children Support Organization or find out how to support the children in Kayunga, Uganda.">
+  <title>Contact & Support | Genuine Hands Children Support Organization</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">
+          <img src="images/logo.svg" alt="Genuine Hands Logo">
+          <div class="logo-text">
+            <strong>Genuine Hands</strong>
+            <span>Children Support Organization</span>
+          </div>
+        </a>
+        <button class="mobile-toggle" aria-label="Menu">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="programs.html">What We Do</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="news.html">News</a>
+          <a href="contact.html" class="active">Contact</a>
+          <a href="contact.html#donate">Donate</a>
+          <a href="contact.html#volunteer">Volunteer</a>
+          <a href="contact.html#donate" class="btn btn-primary">Support Us</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Contact & Support</h1>
+      <p>We would love to hear from you</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3>Get in Touch</h3>
+          <p style="color: var(--text-light); margin-bottom: 30px;">Whether you want to support the children, partner with us, or simply learn more — we welcome your message.</p>
+
+          <div class="contact-item">
+            <div class="contact-icon">📧</div>
+            <div>
+              <strong>Email</strong>
+              <a href="mailto:genuinehandsc@gmail.com">genuinehandsc@gmail.com</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📞</div>
+            <div>
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:+256772670204">+256 772 670204</a><br>
+              <a href="https://wa.me/256772670204" target="_blank" rel="noopener">Chat on WhatsApp</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">📍</div>
+            <div>
+              <strong>Address</strong>
+              P.O. Box 740256<br>
+              Kayunga, Uganda
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon">🏛️</div>
+            <div>
+              <strong>Registration</strong>
+              Company Reg. No. 80034435576861<br>
+              Registered Community-Based Organization in Uganda
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3>Send a Message</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" required placeholder="Full name">
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" required placeholder="you@example.com">
+            </div>
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <select id="subject" name="subject">
+                <option value="General Inquiry">General Inquiry</option>
+                <option value="I want to support / donate">I want to support / donate</option>
+                <option value="Partnership">Partnership</option>
+                <option value="Volunteer">Volunteer</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required placeholder="How can we help you, or how would you like to help?"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+          </form>
+          <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 12px; text-align: center;">This opens your email app to send the message directly to us.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Donation Section – content loaded from data/donations.json -->
+  <section class="section section-alt" id="donate">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Donate</span>
+        <h2>Support the Children Directly</h2>
+        <p id="donate-intro">Your donation helps provide education, food, care and hope.</p>
+      </div>
+
+      <div id="donate-bank-card" style="max-width: 700px; margin: 0 auto 32px; background: white; border-radius: 16px; padding: 36px; box-shadow: var(--shadow); border-top: 5px solid var(--primary);">
+        <!-- filled by JS -->
+      </div>
+
+      <div id="donate-extra-links" style="max-width: 700px; margin: 0 auto 50px; text-align: center;">
+        <!-- extra donation links (PayPal, GoFundMe, Mobile Money, etc.) -->
+      </div>
+
+      <div class="programs-grid">
+        <div class="program-card">
+          <div class="program-icon">🎓</div>
+          <h3>Education</h3>
+          <p>School fees, books, uniforms and learning materials so children can stay in school.</p>
+        </div>
+        <div class="program-card">
+          <div class="program-icon">🍲</div>
+          <h3>Food & Care</h3>
+          <p>Daily meals, clothing and basic necessities for the children at the home and in the community.</p>
+        </div>
+        <div class="program-card">
+          <div class="program-icon">💧</div>
+          <h3>Safe Water & Home</h3>
+          <p>Improvements to living conditions and access to safe water for the children.</p>
+        </div>
+        <div class="program-card">
+          <div class="program-icon">❤️</div>
+          <h3>General Support</h3>
+          <p>Where the need is greatest. We will use your gift carefully for the children.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Volunteer Section -->
+  <section class="section" id="volunteer">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">Volunteer</span>
+        <h2>Come and Serve with Us</h2>
+        <p>We welcome volunteers who want to spend time with the children, help with activities, education support, or practical work at the home.</p>
+      </div>
+
+      <div class="contact-grid">
+        <div>
+          <h3 style="color: var(--primary); margin-bottom: 16px;">Ways You Can Volunteer</h3>
+          <ul style="color: var(--text-light); line-height: 1.9;">
+            <li>• Spend time with the children and give them love and attention</li>
+            <li>• Help with teaching, reading or homework support</li>
+            <li>• Assist with feeding, clothing distribution or daily care</li>
+            <li>• Support practical projects (repairs, gardening, water, etc.)</li>
+            <li>• Share skills (music, sports, arts, vocational skills)</li>
+            <li>• Help with administration or fundraising</li>
+          </ul>
+          <p style="margin-top: 20px; color: var(--text-light);">Whether you can come for a day, a week or longer — we would be happy to welcome you.</p>
+        </div>
+
+        <div class="contact-form">
+          <h3>Volunteer Interest Form</h3>
+          <form id="volunteerForm">
+            <div class="form-group">
+              <label for="vname">Full Name</label>
+              <input type="text" id="vname" name="vname" required placeholder="Your full name">
+            </div>
+            <div class="form-group">
+              <label for="vemail">Email</label>
+              <input type="email" id="vemail" name="vemail" required placeholder="you@example.com">
+            </div>
+            <div class="form-group">
+              <label for="vphone">Phone / WhatsApp</label>
+              <input type="tel" id="vphone" name="vphone" placeholder="+256...">
+            </div>
+            <div class="form-group">
+              <label for="vcountry">Country</label>
+              <input type="text" id="vcountry" name="vcountry" placeholder="Your country">
+            </div>
+            <div class="form-group">
+              <label for="vduration">When can you come?</label>
+              <input type="text" id="vduration" name="vduration" placeholder="e.g. July 2026 for 2 weeks">
+            </div>
+            <div class="form-group">
+              <label for="vskills">Skills or how you would like to help</label>
+              <textarea id="vskills" name="vskills" required placeholder="Tell us a bit about yourself and how you would like to support the children..."></textarea>
+            </div>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px;">
+              <button type="button" id="volunteerEmailBtn" class="btn btn-primary" style="flex: 1; min-width: 140px;">Send by Email</button>
+              <button type="button" id="volunteerWhatsAppBtn" class="btn btn-outline" style="flex: 1; min-width: 140px;">Send by WhatsApp</button>
+            </div>
+          </form>
+          <p style="font-size: 0.85rem; color: var(--text-light); margin-top: 12px; text-align: center;">Choose Email or WhatsApp — both open with your details ready to send to us at genuinehandsc@gmail.com / +256 772 670204.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="images/logo.svg" alt="Genuine Hands" style="width:48px;height:48px;">
+            <div class="logo-text">
+              <strong>Genuine Hands</strong>
+              <span>Children Support Organization</span>
+            </div>
+          </a>
+          <p>A registered Community-Based Organization in Kayunga, Uganda, supporting vulnerable children with care, education and opportunity since 2023.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="programs.html">What We Do</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="news.html">News</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="mailto:genuinehandsc@gmail.com">genuinehandsc@gmail.com</a>
+            <a href="tel:+256772670204">+256 772 670204</a>
+            <a href="https://wa.me/256772670204" target="_blank" rel="noopener">WhatsApp</a>
+            <p style="opacity:0.8; margin-top:8px;">P.O. Box 740256<br>Kayunga, Uganda</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 Genuine Hands Children Support Organization Ltd</div>
+        <div class="reg-info">Company Reg. No. 80034435576861 · Registered CBO in Uganda</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    async function loadDonations() {
+      try {
+        const res = await fetch('data/donations.json');
+        const data = await res.json();
+
+        const introEl = document.getElementById('donate-intro');
+        if (introEl && data.intro) introEl.textContent = data.intro;
+
+        const bankCard = document.getElementById('donate-bank-card');
+        const bank = data.bank || {};
+
+        if (bank.show === false) {
+          bankCard.style.display = 'none';
+        } else {
+          const rows = [];
+          if (bank.bank_name) rows.push(['Bank', bank.bank_name]);
+          if (bank.account_name) rows.push(['Account Name', bank.account_name]);
+          if (bank.account_number) rows.push(['Account Number', bank.account_number, true]);
+          if (bank.swift) rows.push(['Swift Code', bank.swift]);
+
+          const rowsHtml = rows.map(([label, value, highlight]) => `
+            <div style="display: flex; justify-content: space-between; border-bottom: 1px solid #eee; padding-bottom: 12px; gap: 12px; flex-wrap: wrap;">
+              <strong>${escapeHtml(label)}</strong>
+              <span${highlight ? ' style="font-size: 1.2rem; font-weight: 700; color: var(--primary); letter-spacing: 1px;"' : ''}>${escapeHtml(value)}</span>
+            </div>
+          `).join('');
+
+          const notifyLinks = (data.links || [])
+            .filter(l => l.enabled !== false && (l.kind === 'notify' || !l.kind))
+            .map(l => {
+              const cls = l.style === 'outline' ? 'btn btn-outline' : 'btn btn-primary';
+              const margin = l.style === 'outline' ? ' style="margin-left: 10px;"' : '';
+              return `<a href="${escapeHtml(l.url)}" class="${cls}"${margin} target="_blank" rel="noopener">${escapeHtml(l.label)}</a>`;
+            }).join('\n');
+
+          bankCard.innerHTML = `
+            <h3 style="color: var(--primary); margin-bottom: 24px; text-align: center;">${escapeHtml(bank.heading || 'Bank Account Details')}</h3>
+            <div style="display: grid; gap: 16px; font-size: 1.05rem;">
+              ${rowsHtml}
+            </div>
+            ${data.note ? '<p style="margin-top: 24px; font-size: 0.95rem; color: var(--text-light); text-align: center;">' + escapeHtml(data.note) + '</p>' : ''}
+            <div style="text-align: center; margin-top: 24px;">
+              ${notifyLinks}
+            </div>
+          `;
+        }
+
+        // Extra donation platforms (PayPal, GoFundMe, Mobile Money, etc.)
+        // Shown as a separate block when links have type "donation" or id not notify
+        const extraRoot = document.getElementById('donate-extra-links');
+        const extra = (data.links || []).filter(l => l.enabled !== false && l.kind === 'donation');
+        if (extra.length && extraRoot) {
+          extraRoot.innerHTML = `
+            <div style="background: white; border-radius: 16px; padding: 28px; box-shadow: var(--shadow); border: 1px solid var(--border);">
+              <h3 style="color: var(--primary); margin-bottom: 8px;">Other ways to give</h3>
+              <p style="color: var(--text-light); margin-bottom: 20px; font-size: 0.95rem;">Choose a method that works for you.</p>
+              <div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: center;">
+                ${extra.map(l => `
+                  <a href="${escapeHtml(l.url)}" class="btn btn-primary" target="_blank" rel="noopener"
+                     style="min-width: 180px;">
+                    ${escapeHtml(l.label)}
+                  </a>
+                  ${l.description ? '<p style="width:100%; font-size:0.85rem; color:var(--text-light); margin:0;">' + escapeHtml(l.description) + '</p>' : ''}
+                `).join('')}
+              </div>
+            </div>
+          `;
+        }
+      } catch (err) {
+        console.error('Donations load error', err);
+      }
+    }
+
+    loadDonations();
+  </script>
+
+</body>
+</html>

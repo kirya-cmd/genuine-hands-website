@@ -1,0 +1,187 @@
+# Decap CMS configuration for Genuine Hands
+# Works with Netlify Identity + Git Gateway after you deploy to Netlify
+
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "images"
+public_folder: "/images"
+
+collections:
+  - name: "content"
+    label: "Site Content"
+    files:
+      # ---------- NEWS ----------
+      - name: "news"
+        label: "News Posts"
+        file: "data/news.json"
+        fields:
+          - label: "News Posts"
+            name: "posts"
+            widget: "list"
+            summary: "{{fields.title}} — {{fields.date}}"
+            fields:
+              - label: "Unique ID"
+                name: "id"
+                widget: "string"
+                hint: "Short unique key, no spaces (e.g. christmas-2026)"
+              - label: "Title"
+                name: "title"
+                widget: "string"
+              - label: "Date"
+                name: "date"
+                widget: "datetime"
+                date_format: "YYYY-MM-DD"
+                time_format: false
+                format: "YYYY-MM-DD"
+              - label: "Tag"
+                name: "tag"
+                widget: "select"
+                options:
+                  - Celebration
+                  - Education
+                  - Update
+                  - Community
+                  - Care
+                  - Fundraising
+                  - Other
+                default: "Update"
+              - label: "Featured Image"
+                name: "image"
+                widget: "image"
+                choose_url: false
+                media_folder: "/images"
+                public_folder: "/images"
+              - label: "Article Body"
+                name: "body"
+                widget: "markdown"
+                hint: "Write the full article. Separate paragraphs with a blank line."
+
+      # ---------- GALLERY ----------
+      - name: "gallery"
+        label: "Gallery"
+        file: "data/gallery.json"
+        fields:
+          - label: "Gallery Sections"
+            name: "sections"
+            widget: "list"
+            summary: "{{fields.title}}"
+            fields:
+              - label: "Section ID"
+                name: "id"
+                widget: "string"
+                hint: "Short unique key, e.g. christmas-2026"
+              - label: "Label (small badge)"
+                name: "label"
+                widget: "string"
+                required: false
+                hint: "e.g. Recent, Life at Genuine Hands"
+              - label: "Section Title"
+                name: "title"
+                widget: "string"
+              - label: "Description"
+                name: "description"
+                widget: "text"
+                required: false
+              - label: "Photos"
+                name: "photos"
+                widget: "list"
+                summary: "{{fields.caption}}"
+                fields:
+                  - label: "Image"
+                    name: "image"
+                    widget: "image"
+                    choose_url: false
+                    media_folder: "/images"
+                    public_folder: "/images"
+                  - label: "Alt text"
+                    name: "alt"
+                    widget: "string"
+                    required: false
+                    hint: "Short description for accessibility"
+                  - label: "Caption"
+                    name: "caption"
+                    widget: "string"
+
+      # ---------- DONATIONS / SUPPORT ----------
+      - name: "donations"
+        label: "Donations & Support Links"
+        file: "data/donations.json"
+        fields:
+          - label: "Intro text (under the heading)"
+            name: "intro"
+            widget: "text"
+
+          - label: "Bank Account"
+            name: "bank"
+            widget: "object"
+            fields:
+              - label: "Show bank details on the page?"
+                name: "show"
+                widget: "boolean"
+                default: true
+              - label: "Card heading"
+                name: "heading"
+                widget: "string"
+                default: "Bank Account Details"
+              - label: "Bank name"
+                name: "bank_name"
+                widget: "string"
+              - label: "Account name"
+                name: "account_name"
+                widget: "string"
+              - label: "Account number"
+                name: "account_number"
+                widget: "string"
+              - label: "Swift code"
+                name: "swift"
+                widget: "string"
+                required: false
+
+          - label: "Note under bank details"
+            name: "note"
+            widget: "text"
+            required: false
+            hint: "e.g. Please message us after donating so we can thank you."
+
+          - label: "Donation & notify links"
+            name: "links"
+            widget: "list"
+            summary: "{{fields.label}} ({{fields.kind}})"
+            hint: "Add PayPal, GoFundMe, Mobile Money, or any other give link when available. Use kind = donation for external give buttons. Use kind = notify for WhatsApp/Email buttons under the bank card."
+            fields:
+              - label: "ID"
+                name: "id"
+                widget: "string"
+                hint: "Unique key, e.g. paypal or mobile-money"
+              - label: "Button label"
+                name: "label"
+                widget: "string"
+                hint: "e.g. Donate with PayPal"
+              - label: "URL"
+                name: "url"
+                widget: "string"
+                hint: "Full link including https://"
+              - label: "Kind"
+                name: "kind"
+                widget: "select"
+                options:
+                  - { label: "Donation platform (shown as extra give button)", value: "donation" }
+                  - { label: "Notify button (under bank card)", value: "notify" }
+                default: "donation"
+              - label: "Button style"
+                name: "style"
+                widget: "select"
+                options:
+                  - primary
+                  - outline
+                default: "primary"
+              - label: "Short description (optional)"
+                name: "description"
+                widget: "string"
+                required: false
+              - label: "Enabled?"
+                name: "enabled"
+                widget: "boolean"
+                default: true

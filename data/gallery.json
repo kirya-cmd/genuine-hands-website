@@ -1,0 +1,130 @@
+{
+  "sections": [
+    {
+      "id": "christmas-2025",
+      "label": "Recent",
+      "title": "Christmas Celebration 2025",
+      "description": "Children, caregivers and friends celebrating together with food, music, balloons and messages of thanks to supporters near and far.",
+      "photos": [
+        {
+          "image": "images/christmas-group-thankyou.jpg",
+          "alt": "Children in Santa hats holding thank you signs",
+          "caption": "Thank you messages from the children"
+        },
+        {
+          "image": "images/christmas-romania-friends.jpg",
+          "alt": "Children thanking friends from Romania",
+          "caption": "Love to our friends from Romania"
+        },
+        {
+          "image": "images/christmas-hello-supporters.jpg",
+          "alt": "Children holding signs to supporters",
+          "caption": "Hello to Nico J and supporters"
+        },
+        {
+          "image": "images/christmas-balloons-celebration.jpg",
+          "alt": "Children celebrating with balloons under tent",
+          "caption": "Joy under the celebration tent"
+        },
+        {
+          "image": "images/christmas-serving-food.jpg",
+          "alt": "Founder speaking while food is prepared",
+          "caption": "Sharing a special Christmas meal"
+        },
+        {
+          "image": "images/christmas-children-queue.jpg",
+          "alt": "Children lining up for food",
+          "caption": "Children waiting for their meal"
+        },
+        {
+          "image": "images/christmas-founder-speaking.jpg",
+          "alt": "Founder speaking to the children",
+          "caption": "Words of encouragement from the founder"
+        },
+        {
+          "image": "images/christmas-children-seated.jpg",
+          "alt": "Children seated under the tent",
+          "caption": "Gathered under the tent"
+        },
+        {
+          "image": "images/christmas-happy-kids.jpg",
+          "alt": "Happy children smiling at the camera",
+          "caption": "Happy faces of the day"
+        },
+        {
+          "image": "images/outdoor-meal-serving.jpg",
+          "alt": "Serving bread, chicken and drinks outdoors",
+          "caption": "Special meal prepared for the children"
+        }
+      ]
+    },
+    {
+      "id": "everyday-life",
+      "label": "Life at Genuine Hands",
+      "title": "Everyday Care & Moments",
+      "description": "Education, meals, community support and the daily life of the children we care for.",
+      "photos": [
+        {
+          "image": "images/thankyou-aunty-nico.jpg",
+          "alt": "Children holding thank you sign for Aunty Nico",
+          "caption": "Thank you Aunty Nico from Romania"
+        },
+        {
+          "image": "images/children-eating-indoors.jpg",
+          "alt": "Children eating a meal indoors",
+          "caption": "Sharing a meal together"
+        },
+        {
+          "image": "images/children-books.jpg",
+          "alt": "Children with school books",
+          "caption": "Books and learning materials"
+        },
+        {
+          "image": "images/children-materials.jpg",
+          "alt": "Children receiving learning materials",
+          "caption": "Receiving school supplies"
+        },
+        {
+          "image": "images/children-happy.jpg",
+          "alt": "Happy children smiling",
+          "caption": "Smiles of the children"
+        },
+        {
+          "image": "images/celebration.jpg",
+          "alt": "Celebration with the children",
+          "caption": "Celebrating together"
+        },
+        {
+          "image": "images/tree-planting.jpg",
+          "alt": "Tree planting activity",
+          "caption": "Tree planting with the children"
+        },
+        {
+          "image": "images/with-volunteer.jpg",
+          "alt": "Volunteer with the children",
+          "caption": "Time with volunteers"
+        },
+        {
+          "image": "images/hero-group.jpg",
+          "alt": "Group photo of children and caregivers",
+          "caption": "Children, caregivers and friends"
+        },
+        {
+          "image": "images/school-supplies.jpg",
+          "alt": "School supplies",
+          "caption": "School supplies ready for distribution"
+        },
+        {
+          "image": "images/thank-you-sign.jpg",
+          "alt": "Children with thank you sign",
+          "caption": "Messages of gratitude"
+        },
+        {
+          "image": "images/children-gathering.jpg",
+          "alt": "Children gathering",
+          "caption": "Community gathering"
+        }
+      ]
+    }
+  ]
+}

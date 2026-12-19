@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="News and updates from Genuine Hands Children Support Organization in Kayunga, Uganda.">
+  <title>News & Updates | Genuine Hands Children Support Organization</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="icon" href="images/logo.svg" type="image/svg+xml">
+</head>
+<body>
+
+  <header class="header">
+    <div class="container">
+      <nav class="nav">
+        <a href="index.html" class="logo">
+          <img src="images/logo.svg" alt="Genuine Hands Logo">
+          <div class="logo-text">
+            <strong>Genuine Hands</strong>
+            <span>Children Support Organization</span>
+          </div>
+        </a>
+        <button class="mobile-toggle" aria-label="Menu">☰</button>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="about.html">About Us</a>
+          <a href="programs.html">What We Do</a>
+          <a href="gallery.html">Gallery</a>
+          <a href="news.html" class="active">News</a>
+          <a href="contact.html">Contact</a>
+          <a href="contact.html#donate" class="btn btn-primary">Support Us</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>News & Updates</h1>
+      <p>Stories, celebrations and progress from Genuine Hands</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="news-list" id="news-list">
+        <!-- News items are loaded from data/news.json -->
+        <p style="text-align:center; color:#666;">Loading latest updates...</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2>Help Write the Next Chapter</h2>
+      <p>Every update you see here is made possible by people who choose to support the children. You can be part of the next story.</p>
+      <div class="cta-buttons">
+        <a href="contact.html#donate" class="btn btn-white">Support the Children</a>
+        <a href="contact.html" class="btn btn-outline" style="border-color: white; color: white;">Get in Touch</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <img src="images/logo.svg" alt="Genuine Hands" style="width:48px;height:48px;">
+            <div class="logo-text">
+              <strong>Genuine Hands</strong>
+              <span>Children Support Organization</span>
+            </div>
+          </a>
+          <p>A registered Community-Based Organization in Kayunga, Uganda, supporting vulnerable children with care, education and opportunity since 2023.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="programs.html">What We Do</a>
+            <a href="gallery.html">Gallery</a>
+            <a href="news.html">News</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4>Contact</h4>
+          <div class="footer-links">
+            <a href="mailto:genuinehandsc@gmail.com">genuinehandsc@gmail.com</a>
+            <a href="tel:+256772670204">+256 772 670204</a>
+            <a href="https://wa.me/256772670204" target="_blank" rel="noopener">WhatsApp</a>
+            <p style="opacity:0.8; margin-top:8px;">P.O. Box 740256<br>Kayunga, Uganda</p>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <div>© 2026 Genuine Hands Children Support Organization Ltd</div>
+        <div class="reg-info">Company Reg. No. 80034435576861 · Registered CBO in Uganda</div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script>
+    // Load and display news from data/news.json
+    async function loadNews() {
+      const container = document.getElementById('news-list');
+      try {
+        const response = await fetch('data/news.json');
+        const data = await response.json();
+        // Support both { posts: [...] } and legacy plain array
+        const posts = Array.isArray(data) ? data : (data.posts || []);
+
+        // Sort by date, newest first
+        posts.sort((a, b) => new Date(b.date) - new Date(a.date));
+
+        if (!posts.length) {
+          container.innerHTML = '<p style="text-align:center;">No news posts yet.</p>';
+          return;
+        }
+
+        container.innerHTML = posts.map(post => {
+          // Convert markdown-ish body (paragraphs) to HTML
+          const bodyHtml = (post.body || '')
+            .split(/\n\n+/)
+            .map(para => '<p>' + para.replace(/\n/g, '<br>') + '</p>')
+            .join('');
+
+          return `
+          <article class="news-card">
+            <div class="news-image">
+              <img src="${post.image || 'images/logo.svg'}" alt="${escapeHtml(post.title)}">
+            </div>
+            <div class="news-content">
+              <div class="news-meta">
+                <span class="news-date">${formatDate(post.date)}</span>
+                <span class="news-tag">${escapeHtml(post.tag || 'Update')}</span>
+              </div>
+              <h2>${escapeHtml(post.title)}</h2>
+              ${bodyHtml}
+            </div>
+          </article>`;
+        }).join('');
+      } catch (err) {
+        container.innerHTML = '<p style="text-align:center; color:#666;">Unable to load news at the moment. Please try again later.</p>';
+        console.error(err);
+      }
+    }
+
+    function formatDate(dateStr) {
+      if (!dateStr) return '';
+      const d = new Date(dateStr);
+      if (isNaN(d)) return dateStr;
+      const months = ['January','February','March','April','May','June','July','August','September','October','November','December'];
+      return months[d.getMonth()] + ' ' + d.getFullYear();
+    }
+
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    loadNews();
+  </script>
+</body>
+</html>

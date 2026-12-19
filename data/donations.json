@@ -1,0 +1,30 @@
+{
+  "intro": "Your donation helps provide education, food, care and hope. You can send support straight to our bank account.",
+  "bank": {
+    "show": true,
+    "heading": "Bank Account Details",
+    "bank_name": "Equity Bank Uganda",
+    "account_name": "Kirya Misaki Rwebikire",
+    "account_number": "1005103298581",
+    "swift": "EQBLUGKA"
+  },
+  "note": "After making a donation, please send us a message (WhatsApp or email) with your name and the amount so we can thank you and keep proper records.",
+  "links": [
+    {
+      "id": "whatsapp-notify",
+      "label": "Notify us on WhatsApp",
+      "url": "https://wa.me/256772670204?text=Hello%2C%20I%20have%20just%20made%20a%20donation%20to%20Genuine%20Hands.%20My%20name%20is%20",
+      "kind": "notify",
+      "style": "primary",
+      "enabled": true
+    },
+    {
+      "id": "email-notify",
+      "label": "Email us",
+      "url": "mailto:genuinehandsc@gmail.com?subject=Donation%20to%20Genuine%20Hands",
+      "kind": "notify",
+      "style": "outline",
+      "enabled": true
+    }
+  ]
+}
